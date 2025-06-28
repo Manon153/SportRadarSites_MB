@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -9,12 +9,15 @@ import { InteractiveMap } from './pages/InteractiveMap';
 import { UserSpace } from './pages/UserSpace';
 import { Blog } from './pages/Blog';
 import { About } from './pages/About';
+import RegistrationModal from './components/RegistrationModal'; // <== ajout
 
 function App() {
+  const [isModalOpen, setIsModalOpen] = useState(false); // <== ajout
+
   return (
     <Router>
       <div className="min-h-screen bg-white">
-        <Header />
+        <Header onOpenModal={() => setIsModalOpen(true)} /> {/* <== ajout de la prop */}
         <main>
           <Routes>
             <Route path="/" element={<Home />} />
@@ -27,6 +30,7 @@ function App() {
           </Routes>
         </main>
         <Footer />
+        <RegistrationModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} /> {/* <== modal */}
       </div>
     </Router>
   );
