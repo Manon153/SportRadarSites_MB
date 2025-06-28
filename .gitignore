@@ -1,0 +1,16 @@
+# Ignorer les environnements virtuels
+env/
+.venv/
+
+# Ignorer les fichiers de config perso
+config.local.json
+secrets.txt
+
+# Ignorer les fichiers temporaires
+*.log
+*.tmp
+
+# Ignorer les fichiers de VS Code
+.vscode/
+
+.pem

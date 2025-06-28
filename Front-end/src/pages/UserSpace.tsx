@@ -1,4 +1,3 @@
-clear
 import React from 'react';
 import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import { User, Calendar, Clock, Building, Plus, Settings, Bell, Heart, Award, BarChart3 } from 'lucide-react';

@@ -28,7 +28,7 @@ export function Header() {
               <img 
                 src={sportRadarLogo} 
                 alt="Sport Radar Logo" 
-                className="h-10 w-auto transition-all duration-200 group-hover:scale-105"
+                className="h-16 w-auto transition-all duration-200 group-hover:scale-105"
               />
             </div>
           </Link>
