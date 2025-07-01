@@ -1,7 +1,11 @@
 import React from 'react';
 import { Heart, Users, Award, Target, Zap, Shield, Globe, Star } from 'lucide-react';
+import { useState } from 'react';
+import RegistrationModal from '@/components/RegistrationModal.tsx';
 
 export function About() {
+  const [showModal, setShowModal] = useState(false);
+  
   const values = [
     {
       icon: Heart,
@@ -244,7 +248,9 @@ export function About() {
             il y a une place pour vous dans notre communauté.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-gradient-to-r from-amber-400 to-orange-500 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-amber-500 hover:to-orange-600 transition-all duration-200 transform hover:scale-105">
+            <button
+              onClick={() => setShowModal(true)}
+              className="bg-gradient-to-r from-amber-400 to-orange-500 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-amber-500 hover:to-orange-600 transition-all duration-200 transform hover:scale-105">
               Créer mon compte
             </button>
             <button className="bg-transparent text-white px-8 py-4 rounded-lg font-semibold text-lg border-2 border-white/30 hover:bg-white/10 transition-colors">
@@ -253,6 +259,9 @@ export function About() {
           </div>
         </div>
       </section>
+      
+    <RegistrationModal isOpen={showModal} onClose={() => setShowModal(false)} />
+
     </div>
   );
 }
