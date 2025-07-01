@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, User } from 'lucide-react';
-import sportRadarLogo from '../assets/images/sport-radar-logo.jpg';
+import sportRadarLogo from '../assets/images/sport-radar-logo.png';
 import RegistrationModal from './RegistrationModal';
 
 export function Header() {

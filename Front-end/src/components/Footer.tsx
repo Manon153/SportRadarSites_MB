@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
-import sportRadarLogo from '../assets/images/sport-radar-logo.jpg';
+import sportRadarLogo from '../assets/images/sport-radar-logo2.png';
 
 export function Footer() {
   return (
@@ -39,7 +39,7 @@ export function Footer() {
               <img 
                 src={sportRadarLogo} 
                 alt="Sport Radar Logo" 
-                className="h-8 w-auto"
+                className="h-13 w-auto"
               />
             </Link>
             <p className="text-gray-400 mb-8 font-body leading-relaxed">
