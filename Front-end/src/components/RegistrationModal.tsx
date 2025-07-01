@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { X } from 'lucide-react';
+import FocusLock from 'react-focus-lock';
 import RegistrationForm from './RegistrationForm';
 
 type Props = {
@@ -22,19 +23,24 @@ const RegistrationModal = ({ isOpen, onClose }: Props) => {
     <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm transition-opacity"
       onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="registration-title"
     >
-      <div
-        className="bg-white rounded-xl shadow-xl relative max-w-3xl w-full mx-4 animate-fade-in"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <button
-          onClick={onClose}
-          className="absolute top-4 right-4 text-gray-500 hover:text-gray-800"
+      <FocusLock>
+        <div
+          className="bg-white rounded-xl shadow-xl relative max-w-3xl w-full mx-4 animate-fade-in"
+          onClick={(e) => e.stopPropagation()}
         >
-          <X size={24} />
-        </button>
-        <RegistrationForm />
-      </div>
+          <button
+            onClick={onClose}
+            className="absolute top-4 right-4 text-gray-500 hover:text-gray-800"
+          >
+            <X size={24} />
+          </button>
+          <RegistrationForm />
+        </div>
+      </FocusLock>
     </div>
   );
 };

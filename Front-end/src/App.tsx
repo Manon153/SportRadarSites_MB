@@ -9,15 +9,16 @@ import { InteractiveMap } from './pages/InteractiveMap';
 import { UserSpace } from './pages/UserSpace';
 import { Blog } from './pages/Blog';
 import { About } from './pages/About';
-import RegistrationModal from './components/RegistrationModal'; // <== ajout
+import Modal from '@/components/Modal';
+import RegistrationForm from '@/components/RegistrationForm';
 
 function App() {
-  const [isModalOpen, setIsModalOpen] = useState(false); // <== ajout
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
     <Router>
       <div className="min-h-screen bg-white">
-        <Header onOpenModal={() => setIsModalOpen(true)} /> {/* <== ajout de la prop */}
+        <Header isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
         <main>
           <Routes>
             <Route path="/" element={<Home />} />
@@ -30,7 +31,9 @@ function App() {
           </Routes>
         </main>
         <Footer />
-        <RegistrationModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} /> {/* <== modal */}
+        <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
+          <RegistrationForm />
+        </Modal>
       </div>
     </Router>
   );

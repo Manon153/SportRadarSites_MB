@@ -1,12 +1,15 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, User } from 'lucide-react';
 import sportRadarLogo from '../assets/images/sport-radar-logo.png';
-import RegistrationModal from './RegistrationModal';
 
-export function Header() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isModalOpen, setIsModalOpen] = useState(false);
+type Props = {
+  isModalOpen: boolean;
+  setIsModalOpen: React.Dispatch<React.SetStateAction<boolean>>;
+};
+
+export function Header({ isModalOpen, setIsModalOpen }: Props) {
+  const [isMenuOpen, setIsMenuOpen] = React.useState(false);
   const location = useLocation();
 
   const navigation = [
@@ -31,7 +34,7 @@ export function Header() {
                 <img
                   src={sportRadarLogo}
                   alt="Sport Radar Logo"
-                  className="h-16 w-auto transition-all duration-200 group-hover:scale-105"
+                  className="h-20 max-h-20 w-auto object-contain transition-all duration-200 group-hover:scale-105"
                 />
               </div>
             </Link>
@@ -123,8 +126,6 @@ export function Header() {
           )}
         </div>
       </header>
-
-      <RegistrationModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
     </>
   );
 }

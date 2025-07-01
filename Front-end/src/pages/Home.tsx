@@ -1,8 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Search, MapPin, Calendar, Users, Star, Zap, Heart, Award, ArrowRight, Target } from 'lucide-react';
+import { useState } from 'react';
+import Modal from '@/components/Modal';
+import RegistrationForm from '@/components/RegistrationForm';
+
 
 export function Home() {
+  const [openModal, setOpenModal] = useState(false);
+
   const features = [
     {
       icon: Search,
@@ -42,6 +48,10 @@ export function Home() {
 
   return (
     <div className="min-h-screen bg-sport-gray">
+      <Modal isOpen={openModal} onClose={() => setOpenModal(false)}>
+        <RegistrationForm />
+      </Modal>
+
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-white via-sport-gray to-gray-100 py-20 lg:py-32 overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1200')] bg-cover bg-center opacity-5"></div>
@@ -224,7 +234,8 @@ export function Home() {
             Rejoignez des milliers d'utilisateurs qui ont déjà trouvé leur passion sportive sur Sport Radar.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <button className="btn-primary text-lg px-8 py-4">
+            <button onClick={() => setOpenModal(true)}
+              className="bg-gradient-to-r from-amber-400 to-orange-500 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-amber-500 hover:to-orange-600 transition-all duration-200 transform hover:scale-105">
               Créer mon compte gratuit
             </button>
             <Link
