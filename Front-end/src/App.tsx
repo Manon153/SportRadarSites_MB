@@ -33,8 +33,9 @@ function App() {
         </main>
         <Footer />
         <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
-          <RegistrationForm />
+         <RegistrationForm setIsModalOpen={setIsModalOpen} />
         </Modal>
+
       </div>
     </Router>
   );

@@ -1,6 +1,10 @@
 import React, { useState } from 'react';
 
-const RegistrationForm = () => {
+type Props = {
+  setIsModalOpen: (value: boolean) => void;
+};
+
+const RegistrationForm = ({ setIsModalOpen }: Props) => {
   const [role, setRole] = useState('particulier');
   const [formData, setFormData] = useState({
     nom: '',
@@ -32,8 +36,28 @@ const RegistrationForm = () => {
 
   const isPasswordValid = Object.values(passwordChecks).every(Boolean);
 
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+
+    try {
+      const response = await fetch('https://ton-backend.com/api/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      if (!response.ok) throw new Error('Erreur lors de l’inscription');
+      const data = await response.json();
+      console.log('Inscription réussie :', data);
+      setIsModalOpen(false);
+    } catch (error) {
+      console.error('Erreur:', error);
+      alert('Une erreur est survenue pendant l’inscription.');
+    }
+  };
+
   return (
-    <div className="max-w-2xl mx-auto p-6 bg-white rounded-xl shadow-lg text-sm">
+    <form onSubmit={handleSubmit} className="max-w-2xl mx-auto p-6 bg-white rounded-xl shadow-lg text-sm">
       <h2 className="text-xl font-bold mb-4 text-center">Créer un compte</h2>
 
       {/* Rôle */}
@@ -50,7 +74,6 @@ const RegistrationForm = () => {
         </select>
       </div>
 
-      {/* Nom entreprise directement après le rôle */}
       {role === 'entreprise' && (
         <div className="mb-3">
           <input
@@ -60,6 +83,7 @@ const RegistrationForm = () => {
             value={formData.entrepriseNom}
             onChange={handleChange}
             className="w-full p-2 border border-gray-300 rounded"
+            required
           />
         </div>
       )}
@@ -100,7 +124,7 @@ const RegistrationForm = () => {
         )}
       </div>
 
-      {/* Nom et prénom */}
+      {/* Nom / Prénom */}
       {role === 'coach' ? (
         <div className="mb-2 flex gap-2">
           <input
@@ -149,7 +173,6 @@ const RegistrationForm = () => {
         </>
       )}
 
-      {/* Age ou nom de l’entité */}
       {role === 'coach' && (
         <div className="mb-2">
           <input
@@ -188,7 +211,6 @@ const RegistrationForm = () => {
         />
       </div>
 
-      {/* Code postal + Ville */}
       <div className="mb-2 flex gap-2">
         <input
           type="text"
@@ -197,6 +219,7 @@ const RegistrationForm = () => {
           value={formData.codePostal}
           onChange={handleChange}
           className="w-1/2 p-2 border border-gray-300 rounded"
+          required
         />
         <input
           type="text"
@@ -205,10 +228,10 @@ const RegistrationForm = () => {
           value={formData.ville}
           onChange={handleChange}
           className="w-1/2 p-2 border border-gray-300 rounded"
+          required
         />
       </div>
 
-      {/* Téléphone */}
       <div className="mb-2">
         <input
           type="text"
@@ -217,16 +240,17 @@ const RegistrationForm = () => {
           value={formData.telephone}
           onChange={handleChange}
           className="w-full p-2 border border-gray-300 rounded"
+          required
         />
       </div>
 
-      {/* Abonnement */}
       <div className="mb-2">
         <select
           name="abonnement"
           value={formData.abonnement}
           onChange={handleChange}
           className="w-full p-2 border border-gray-300 rounded"
+          required
         >
           <option value="">Type d’abonnement</option>
           <option value="1">Gratuit</option>
@@ -234,7 +258,6 @@ const RegistrationForm = () => {
         </select>
       </div>
 
-      {/* Activité coach */}
       {role === 'coach' && (
         <div className="mb-2">
           <input
@@ -249,12 +272,13 @@ const RegistrationForm = () => {
       )}
 
       <button
+        type="submit"
         className="w-full mt-4 bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 rounded disabled:opacity-50"
         disabled={!isPasswordValid}
       >
         S'inscrire
       </button>
-    </div>
+    </form>
   );
 };
 
