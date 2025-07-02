@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "title": "Le confort d'avancer à l'état pur",
+    "category": "Arts Martiaux",
+    "location": "Maury S.A.R.L. - Saint Éric 8ème",
+    "time": "07h00 - 08h30",
+    "instructor": "Gabriel de Guilbert",
+    "rating": 3.7,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 7,
+    "totalSpots": 18,
+    "tags": [
+      "Tous niveaux",
+      "Discipline",
+      "Confiance"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "L'avantage d'innover de manière sûre",
+    "category": "Fitness",
+    "location": "Thierry S.A. - Leblanc-la-Forêt 7ème",
+    "time": "09h00 - 10h30",
+    "instructor": "Franck Ledoux",
+    "rating": 4.6,
+    "price": 35,
+    "image": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 8,
+    "totalSpots": 10,
+    "tags": [
+      "Intermédiaire",
+      "Force",
+      "Endurance"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Le plaisir d'avancer autrement",
+    "category": "Running",
+    "location": "Pelletier SARL - Aubry-sur-Bertrand 9ème",
+    "time": "19h00 - 19h45",
+    "instructor": "Chantal Hoareau",
+    "rating": 3.7,
+    "price": 25,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 10,
+    "totalSpots": 23,
+    "tags": [
+      "Débutant",
+      "Vitesse",
+      "Extérieur"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "L'avantage de changer à sa source",
+    "category": "Sport Zen",
+    "location": "Lambert et Fils - Leleu 15ème",
+    "time": "19h30 - 20h00",
+    "instructor": "Augustin Rey de Gillet",
+    "rating": 4.3,
+    "price": 30,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 1,
+    "totalSpots": 18,
+    "tags": [
+      "Avancé",
+      "Respiration",
+      "Méditation"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Le droit de louer plus facilement",
+    "category": "Danse",
+    "location": "Monnier - Leconte 3ème",
+    "time": "09h00 - 09h45",
+    "instructor": "Zacharie-Tristan Guérin",
+    "rating": 4.8,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 9,
+    "totalSpots": 17,
+    "tags": [
+      "Avancé",
+      "Rythme",
+      "Énergie"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "La possibilité de changer plus facilement",
+    "category": "Yoga",
+    "location": "Gillet - Riou 20ème",
+    "time": "11h30 - 11h15",
+    "instructor": "Geneviève Pottier-Germain",
+    "rating": 4.5,
+    "price": 35,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 2,
+    "totalSpots": 18,
+    "tags": [
+      "Intermédiaire",
+      "Relaxation",
+      "Équilibre"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Le pouvoir d'innover plus rapidement",
+    "category": "Sport Zen",
+    "location": "Duhamel Wagner SARL - Bègue 8ème",
+    "time": "20h00 - 21h30",
+    "instructor": "Nicole Weiss",
+    "rating": 4.7,
+    "price": 25,
+    "image": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 1,
+    "totalSpots": 20,
+    "tags": [
+      "Avancé",
+      "Pleine conscience",
+      "Respiration"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Le confort d'innover plus facilement",
+    "category": "Danse",
+    "location": "Vallet Guilbert S.A.S. - Letellier 15ème",
+    "time": "20h30 - 20h15",
+    "instructor": "Pénélope-Noémi Étienne",
+    "rating": 3.7,
+    "price": 20,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 12,
+    "totalSpots": 25,
+    "tags": [
+      "Avancé",
+      "Énergie",
+      "Rythme"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Le confort de concrétiser vos projets plus rapidement",
+    "category": "Danse",
+    "location": "Masson S.A. - Bazin 16ème",
+    "time": "12h30 - 12h15",
+    "instructor": "Anouk Collin",
+    "rating": 3.6,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 8,
+    "totalSpots": 14,
+    "tags": [
+      "Intermédiaire",
+      "Énergie",
+      "Coordination"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "L'avantage de concrétiser vos projets à la pointe",
+    "category": "Running",
+    "location": "Lenoir - Saint Maggie 13ème",
+    "time": "16h30 - 17h00",
+    "instructor": "Juliette Lecoq-Clerc",
+    "rating": 4.4,
+    "price": 30,
+    "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 6,
+    "totalSpots": 12,
+    "tags": [
+      "Débutant",
+      "Endurance",
+      "Extérieur"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Le plaisir d'innover autrement",
+    "category": "Arts Martiaux",
+    "location": "De Sousa Bernard et Fils - Charrier 10ème",
+    "time": "20h30 - 21h00",
+    "instructor": "Philippe Gautier",
+    "rating": 4.2,
+    "price": 30,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 3,
+    "totalSpots": 20,
+    "tags": [
+      "Avancé",
+      "Confiance",
+      "Discipline"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "La liberté de changer plus facilement",
+    "category": "Danse",
+    "location": "Ledoux - Gimenez 20ème",
+    "time": "20h00 - 21h30",
+    "instructor": "Adélaïde Le Camus",
+    "rating": 3.8,
+    "price": 25,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 16,
+    "totalSpots": 19,
+    "tags": [
+      "Débutant",
+      "Énergie",
+      "Rythme"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "La possibilité d'évoluer plus facilement",
+    "category": "Aqua",
+    "location": "Dias - Aubry 2ème",
+    "time": "06h00 - 07h00",
+    "instructor": "Pauline de la Gimenez",
+    "rating": 3.9,
+    "price": 35,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 7,
+    "totalSpots": 19,
+    "tags": [
+      "Débutant",
+      "Débutant",
+      "Rafraîchissant"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "L'assurance d'atteindre vos buts à l'état pur",
+    "category": "Running",
+    "location": "Navarro - SauvageBourg 6ème",
+    "time": "07h00 - 07h45",
+    "instructor": "Frédéric Andre-Maillot",
+    "rating": 3.9,
+    "price": 35,
+    "image": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 17,
+    "totalSpots": 25,
+    "tags": [
+      "Intermédiaire",
+      "Endurance",
+      "Extérieur"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "L'avantage de changer sans soucis",
+    "category": "Arts Martiaux",
+    "location": "Robert Guérin et Fils - Saint Daniel 17ème",
+    "time": "10h30 - 11h00",
+    "instructor": "Jacques Guérin",
+    "rating": 4.2,
+    "price": 20,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 14,
+    "totalSpots": 21,
+    "tags": [
+      "Débutant",
+      "Autodéfense",
+      "Discipline"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Le pouvoir de changer plus rapidement",
+    "category": "Danse",
+    "location": "Delmas S.A.R.L. - Briand 3ème",
+    "time": "14h00 - 15h30",
+    "instructor": "Suzanne Chauveau",
+    "rating": 4.6,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 0,
+    "totalSpots": 17,
+    "tags": [
+      "Débutant",
+      "Coordination",
+      "Rythme"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "La liberté d'avancer de manière efficace",
+    "category": "Fitness",
+    "location": "Petitjean - Nicolas 18ème",
+    "time": "14h00 - 15h00",
+    "instructor": "Étienne Aubert-Regnier",
+    "rating": 3.7,
+    "price": 35,
+    "image": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 6,
+    "totalSpots": 25,
+    "tags": [
+      "Intermédiaire",
+      "Force",
+      "Endurance"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Le confort d'atteindre vos buts plus facilement",
+    "category": "Yoga",
+    "location": "Pinto - Sanchez 14ème",
+    "time": "07h00 - 08h30",
+    "instructor": "Capucine Girard",
+    "rating": 4.1,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 11,
+    "totalSpots": 23,
+    "tags": [
+      "Débutant",
+      "Relaxation",
+      "Équilibre"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Le plaisir de changer plus facilement",
+    "category": "Running",
+    "location": "Vallée - Benoitnec 18ème",
+    "time": "19h00 - 19h45",
+    "instructor": "Émile Gillet",
+    "rating": 4.2,
+    "price": 30,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 6,
+    "totalSpots": 16,
+    "tags": [
+      "Avancé",
+      "Vitesse",
+      "Extérieur"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Le pouvoir d'innover de manière sûre",
+    "category": "Running",
+    "location": "Renault - Grenierdan 18ème",
+    "time": "20h00 - 21h00",
+    "instructor": "Étienne Collet",
+    "rating": 4.8,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 0,
+    "totalSpots": 13,
+    "tags": [
+      "Intermédiaire",
+      "Vitesse",
+      "Endurance"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "La possibilité d'évoluer de manière efficace",
+    "category": "Aqua",
+    "location": "Lemoine SA - Mercier-sur-Parent 1ème",
+    "time": "09h30 - 09h15",
+    "instructor": "Luc Mathieu-Colas",
+    "rating": 5.0,
+    "price": 25,
+    "image": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 12,
+    "totalSpots": 15,
+    "tags": [
+      "Avancé",
+      "Rafraîchissant",
+      "Débutant"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "L'avantage de rouler sans soucis",
+    "category": "Yoga",
+    "location": "Humbert et Fils - Moreno-sur-Barbe 18ème",
+    "time": "09h30 - 09h15",
+    "instructor": "Josette Martins",
+    "rating": 3.6,
+    "price": 25,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 9,
+    "totalSpots": 11,
+    "tags": [
+      "Débutant",
+      "Équilibre",
+      "Relaxation"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "La liberté d'innover naturellement",
+    "category": "Danse",
+    "location": "Hamel - Saint CélineBourg 3ème",
+    "time": "20h00 - 20h45",
+    "instructor": "René Benoit",
+    "rating": 4.4,
+    "price": 20,
+    "image": "https://images.pexels.com/photos/3822622/pexels-photo-3822622.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 2,
+    "totalSpots": 12,
+    "tags": [
+      "Débutant",
+      "Énergie",
+      "Coordination"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Le confort de louer plus rapidement",
+    "category": "Danse",
+    "location": "Lemaître Jacquet S.A. - Devaux-la-Forêt 19ème",
+    "time": "15h00 - 16h30",
+    "instructor": "Adrienne Martineau Le Dupré",
+    "rating": 4.3,
+    "price": 25,
+    "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 6,
+    "totalSpots": 12,
+    "tags": [
+      "Intermédiaire",
+      "Énergie",
+      "Rythme"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Le confort d'innover plus rapidement",
+    "category": "Yoga",
+    "location": "Bernier S.A.S. - Maillard 11ème",
+    "time": "10h30 - 10h15",
+    "instructor": "Thibaut Lacroix Le Martins",
+    "rating": 4.9,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 14,
+    "totalSpots": 19,
+    "tags": [
+      "Tous niveaux",
+      "Équilibre",
+      "Souplesse"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "La possibilité de concrétiser vos projets en toute tranquilité",
+    "category": "Fitness",
+    "location": "Morin et Fils - BaronVille 12ème",
+    "time": "14h00 - 15h30",
+    "instructor": "Jacques Pires",
+    "rating": 4.8,
+    "price": 20,
+    "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 4,
+    "totalSpots": 18,
+    "tags": [
+      "Avancé",
+      "Cardio",
+      "Force"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "La liberté d'innover plus facilement",
+    "category": "Running",
+    "location": "Courtois - GuilbertVille 18ème",
+    "time": "14h30 - 15h00",
+    "instructor": "Auguste Blot",
+    "rating": 3.9,
+    "price": 15,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 10,
+    "totalSpots": 10,
+    "tags": [
+      "Avancé",
+      "Extérieur",
+      "Endurance"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "L'avantage d'évoluer autrement",
+    "category": "Arts Martiaux",
+    "location": "Dupont Le Gall SARL - Sainte Marc 7ème",
+    "time": "14h00 - 15h00",
+    "instructor": "Xavier Henry-Monnier",
+    "rating": 4.6,
+    "price": 20,
+    "image": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 19,
+    "totalSpots": 19,
+    "tags": [
+      "Tous niveaux",
+      "Autodéfense",
+      "Discipline"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Le confort d'atteindre vos buts de manière efficace",
+    "category": "Fitness",
+    "location": "Gallet Le Roux S.A.R.L. - Da Costa 11ème",
+    "time": "16h30 - 17h30",
+    "instructor": "Bernard Weber",
+    "rating": 4.7,
+    "price": 25,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 0,
+    "totalSpots": 11,
+    "tags": [
+      "Tous niveaux",
+      "Endurance",
+      "Force"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Le pouvoir de louer en toute tranquilité",
+    "category": "Danse",
+    "location": "Leleu SARL - Clerc 2ème",
+    "time": "06h00 - 06h45",
+    "instructor": "Noémi Le Leroy",
+    "rating": 4.8,
+    "price": 35,
+    "image": "https://images.pexels.com/photos/416717/pexels-photo-416717.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "spots": 8,
+    "totalSpots": 14,
+    "tags": [
+      "Tous niveaux",
+      "Coordination",
+      "Énergie"
+    ]
+  }
+]

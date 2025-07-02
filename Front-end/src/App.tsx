@@ -12,6 +12,7 @@ import { About } from './pages/About';
 import Modal from '@/components/Modal';
 import RegistrationForm from '@/components/RegistrationForm';
 
+
 function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
