@@ -244,6 +244,7 @@ const RegistrationForm = ({ setIsModalOpen }: Props) => {
         />
       </div>
 
+{/*
       <div className="mb-2">
         <select
           name="abonnement"
@@ -257,7 +258,7 @@ const RegistrationForm = ({ setIsModalOpen }: Props) => {
           <option value="2">Premium</option>
         </select>
       </div>
-
+*/}
       {role === 'coach' && (
         <div className="mb-2">
           <input
