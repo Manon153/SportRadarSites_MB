@@ -39,11 +39,20 @@ const RegistrationForm = ({ setIsModalOpen }: Props) => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
+    // Vérification que l’âge est bien un entier si l’utilisateur est un particulier
+    if (role === 'particulier' && formData.age && !/^\d+$/.test(formData.age)) {
+      alert("Veuillez entrer un âge valide (nombre entier uniquement).");
+      return;
+  }
+
     try {
+      const payload = { ...formData };
+      delete payload.abonnement;
+
       const response = await fetch('https://ton-backend.com/api/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+        body: JSON.stringify(payload),
       });
 
       if (!response.ok) throw new Error('Erreur lors de l’inscription');
@@ -178,7 +187,7 @@ const RegistrationForm = ({ setIsModalOpen }: Props) => {
           <input
             type="text"
             name="age"
-            placeholder="Votre entité se nomme"
+            placeholder="Nom de l'entité"
             value={formData.age}
             onChange={handleChange}
             className="w-full p-2 border border-gray-300 rounded"
@@ -188,7 +197,7 @@ const RegistrationForm = ({ setIsModalOpen }: Props) => {
       {role === 'particulier' && (
         <div className="mb-2">
           <input
-            type="text"
+            type="number"
             name="age"
             placeholder="Âge"
             value={formData.age}

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Crown, CheckCircle, Star, Users, Calendar, Zap, Heart, Award, ArrowRight } from 'lucide-react';
 
-export function PersonalCoach() {
+export default function PersonalCoach() {
   const plans = [
     {
       name: 'Starter',

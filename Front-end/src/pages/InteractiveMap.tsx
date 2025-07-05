@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { MapPin, Search, Filter, Navigation, Clock, Star, Users } from 'lucide-react';
 
-export function InteractiveMap() {
+export default function InteractiveMap() {
   const [selectedActivity, setSelectedActivity] = useState(null);
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('');

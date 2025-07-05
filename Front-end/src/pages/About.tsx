@@ -13,7 +13,7 @@ import Modal from '@/components/Modal';
 import RegistrationForm from '@/components/RegistrationForm';
 
 
-export function About() {
+export default function About() {
   const [showModal, setShowModal] = useState(false);
 
   const values = [

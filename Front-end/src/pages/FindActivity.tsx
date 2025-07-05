@@ -4,7 +4,7 @@ import activities from '../data/activities.json';
 import ActivityCard from '../components/ActivityCard';
 import type { Activity } from '../components/ActivityCard';
 
-export function FindActivity() {
+export default function FindActivity() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('');
   const [selectedLocation, setSelectedLocation] = useState('');

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Calendar, User, Clock, ArrowRight, Search, Tag } from 'lucide-react';
 
-export function Blog() {
+export default function Blog() {
   const [selectedCategory, setSelectedCategory] = useState('');
   const [searchTerm, setSearchTerm] = useState('');
 

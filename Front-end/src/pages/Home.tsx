@@ -6,7 +6,7 @@ import Modal from '@/components/Modal';
 import RegistrationForm from '@/components/RegistrationForm';
 
 
-export function Home() {
+export default function Home() {
   const [openModal, setOpenModal] = useState(false);
 
   const features = [
