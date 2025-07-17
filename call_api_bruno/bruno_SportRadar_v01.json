@@ -1,0 +1,284 @@
+{
+  "name": "SportRadar",
+  "version": "1",
+  "items": [
+    {
+      "type": "folder",
+      "name": "function_edge",
+      "filename": "function_edge",
+      "seq": 2,
+      "root": {
+        "meta": {
+          "name": "function_edge",
+          "seq": 2
+        }
+      },
+      "items": [
+        {
+          "type": "http",
+          "name": "1 crée compte utilisateurs",
+          "filename": "1 crée compte utilisateurs.bru",
+          "seq": 1,
+          "request": {
+            "url": "{{SUPABASE_URL}}/auth/v1/signup",
+            "method": "POST",
+            "headers": [
+              {
+                "name": "apikey",
+                "value": "{{SUPABASE_API_KEY}}",
+                "enabled": true
+              },
+              {
+                "name": "Content-Type",
+                "value": "application/json",
+                "enabled": true
+              }
+            ],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"email\": \"{{TEST_EMAIL}}\",\n  \"password\": \"{{TEST_PASSWORD}}\"\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "exemple : add_user_info_function_edge",
+          "filename": "exemple - add_user_info_function_edge.bru",
+          "seq": 3,
+          "request": {
+            "url": "{{SUPABASE_URL}}/functions/v1/user_info_add",
+            "method": "POST",
+            "headers": [
+              {
+                "name": "Authorization",
+                "value": "Bearer {{TEST_JWT}}",
+                "enabled": true
+              }
+            ],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"fk_role\": 2,\n  \"fk_abonnement\": 3,\n  \"nom\": \"Dupont\",\n  \"prenom\": \"bruno_edge\",\n  \"age\": 35,\n  \"adresse\": \"123 Rue de la République, 75001 Paris, France\",\n  \"telephone\": 33612345678\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "none"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "2 Sign_in",
+          "filename": "2 Sign_in.bru",
+          "seq": 2,
+          "request": {
+            "url": "{{SUPABASE_URL}}/auth/v1/token?grant_type=password",
+            "method": "POST",
+            "headers": [
+              {
+                "name": "apikey",
+                "value": "{{SUPABASE_API_KEY}}",
+                "enabled": true
+              },
+              {
+                "name": "Content-Type",
+                "value": "application/json",
+                "enabled": true
+              }
+            ],
+            "params": [
+              {
+                "name": "grant_type",
+                "value": "password",
+                "type": "query",
+                "enabled": true
+              }
+            ],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"email\" : \"{{TEST_EMAIL}}\",\n  \"password\" : \"{{TEST_PASSWORD}}\"\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {
+              "req": "\n"
+            },
+            "vars": {},
+            "assertions": [],
+            "tests": "// Récupère l’objet JSON de la réponse\nlet data = res.body;\n\n// Stocke l’access_token dans ta variable d’environnement \"access_token\"\nbru.setEnvVar(\"TEST_JWT\", data.access_token);\n",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "sql_request",
+      "filename": "sql_request",
+      "seq": 3,
+      "root": {
+        "meta": {
+          "name": "sql_request",
+          "seq": 3
+        }
+      },
+      "items": [
+        {
+          "type": "http",
+          "name": "3 set_user_info_function_edge copy",
+          "filename": "3 set_user_info_function_edge copy.bru",
+          "seq": 1,
+          "request": {
+            "url": "{{SUPABASE_URL}}/rest/v1/rpc/set_user_info",
+            "method": "POST",
+            "headers": [
+              {
+                "name": "Authorization",
+                "value": "Bearer {{TEST_JWT}}",
+                "enabled": true
+              },
+              {
+                "name": "apikey",
+                "value": "{{SUPABASE_API_KEY}}",
+                "enabled": true
+              },
+              {
+                "name": "Content-Type",
+                "value": "application/json",
+                "enabled": true
+              }
+            ],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"p_data\": {\n    \"prenom\": \"sql_function\",\n    \"mail\": \"jean@example.com\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "none"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "get_all_reference",
+          "filename": "get_all_reference.bru",
+          "seq": 2,
+          "request": {
+            "url": "{{SUPABASE_URL}}/rest/v1/rpc/get_all_refs",
+            "method": "POST",
+            "headers": [
+              {
+                "name": "apikey",
+                "value": "{{SUPABASE_API_KEY}}",
+                "enabled": true
+              }
+            ],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "activeEnvironmentUid": "7W2AzPpuR09fXCpuHeZWy",
+  "environments": [
+    {
+      "variables": [
+        {
+          "name": "SUPABASE_URL",
+          "value": "https://xjejdeobqrrmcwtdfpol.supabase.co",
+          "enabled": true,
+          "secret": false,
+          "type": "text"
+        },
+        {
+          "name": "SUPABASE_API_KEY",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhqZWpkZW9icXJybWN3dGRmcG9sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTA5MzEzOTksImV4cCI6MjA2NjUwNzM5OX0.AIkMjzQtoyWEydDbPU-e06YSe1GMXgAdWjTfc4CX4bM",
+          "enabled": true,
+          "secret": false,
+          "type": "text"
+        },
+        {
+          "name": "TEST_EMAIL",
+          "value": "nouvelle.utilisateur@exemple.com",
+          "enabled": true,
+          "secret": false,
+          "type": "text"
+        },
+        {
+          "name": "TEST_PASSWORD",
+          "value": "123456",
+          "enabled": true,
+          "secret": false,
+          "type": "text"
+        },
+        {
+          "name": "TEST_JWT",
+          "value": "eyJhbGciOiJIUzI1NiIsImtpZCI6InlHR0ZUK0xnQlJCU0ZrMzkiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3hqZWpkZW9icXJybWN3dGRmcG9sLnN1cGFiYXNlLmNvL2F1dGgvdjEiLCJzdWIiOiIwOGQ1ZjcxNi1kNzc2LTRjZTYtOTZiOS1lNjAwOTg1M2FkZjEiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzUyNzU4MDIxLCJpYXQiOjE3NTI3NTQ0MjEsImVtYWlsIjoibm91dmVsbGUudXRpbGlzYXRldXJAZXhlbXBsZS5jb20iLCJwaG9uZSI6IiIsImFwcF9tZXRhZGF0YSI6eyJwcm92aWRlciI6ImVtYWlsIiwicHJvdmlkZXJzIjpbImVtYWlsIl19LCJ1c2VyX21ldGFkYXRhIjp7ImVtYWlsIjoibm91dmVsbGUudXRpbGlzYXRldXJAZXhlbXBsZS5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicGhvbmVfdmVyaWZpZWQiOmZhbHNlLCJzdWIiOiIwOGQ1ZjcxNi1kNzc2LTRjZTYtOTZiOS1lNjAwOTg1M2FkZjEifSwicm9sZSI6ImF1dGhlbnRpY2F0ZWQiLCJhYWwiOiJhYWwxIiwiYW1yIjpbeyJtZXRob2QiOiJwYXNzd29yZCIsInRpbWVzdGFtcCI6MTc1Mjc1NDQyMX1dLCJzZXNzaW9uX2lkIjoiYzI5MWIyOTktYzYyYi00MTBjLTkxNDUtN2NmZmVmMDM2ZTkyIiwiaXNfYW5vbnltb3VzIjpmYWxzZX0.JLvqbHqfhTAvGMj_LGAaV4G69uXm07cwZUiomtCCG14",
+          "secret": false,
+          "enabled": true,
+          "type": "text"
+        }
+      ],
+      "name": "sportRadar"
+    }
+  ],
+  "root": {
+    "docs": "# tester la création de comptes\n\n## A.variable d'environnement : \n- **SUPERBASE_API** : api public \n- **SUPERBASE_URL**  : url de base pour construire les endpoints\n\n## B.compte utilisateurs connexion\n- **1 crée un compte**  : utilise les variable environnement de test {{TEST_EMAIL}} {{TEST_MOTDEPASSE}}\n- **2 sign_in** : se connecter au compte utilisateur test  et sauvegarde la clés jwt dans {{TEST_JWT}}\n- **3 set_user_infos** : *(⚠️ utilise **2 sign_in** avant pour capturer la clés {{TEST_JWT\n\n\n\n## C.front-end information :\n- **get_all_reference** : recuperer tout les tables de référence : \"**ref_xxxxx**\" permet côter back-end pour avoir crée les liste de choix  la structure exemple de sortie : \n\n```json\n{\n  \"nom_table\" : {\n      \"id\": cette valeur et à renvoie au bakends\n      \"nom\" : cette valeur permet d'afficher a l'utilisateur les différent options\n  }\n}\n```"
+  },
+  "brunoConfig": {
+    "version": "1",
+    "name": "SportRadar",
+    "type": "collection",
+    "ignore": [
+      "node_modules",
+      ".git"
+    ],
+    "size": 0.0013093948364257812,
+    "filesCount": 4
+  }
+}
