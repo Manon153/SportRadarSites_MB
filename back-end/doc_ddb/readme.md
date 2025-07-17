@@ -6,7 +6,7 @@ Gérer nos base de donnée :
 # premier lancements
 ```bash
 # premier lancement
-cd doc_ddb
+cd back-end/doc_ddb
 git clone https://github.com/drawdb-io/drawdb
 cd drawdb
 npm install 
@@ -31,5 +31,6 @@ npm run dev
 
 ```textplain
 fk_.... ---> id
+
 ```
 
