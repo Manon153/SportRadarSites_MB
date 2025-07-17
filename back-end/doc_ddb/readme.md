@@ -16,7 +16,7 @@ npm run dev
 # commander le programme une fois installer 
 ```bash
 # lancer le logicielle de ddb
-cd doc_ddb/drawdb
+cd back-end/doc_ddb/drawdb
 npm run dev
 ```
 
