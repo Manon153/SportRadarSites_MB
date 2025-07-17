@@ -1,9 +1,17 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
-import sportRadarLogo from '../assets/images/sport-radar-logo.jpg';
+import sportRadarLogo from '../assets/images/sport-radar-logo2.png';
+import Modal from './Modal';
+import LegalContent from './LegalContent';
+import PrivacyContent from './PrivacyContent';
+import CGUContent from './CGUContent';
 
 export function Footer() {
+  const [isLegalOpen, setIsLegalOpen] = useState(false);
+  const [isPrivacyOpen, setIsPrivacyOpen] = useState(false);
+  const [isCGUOpen, setIsCGUOpen] = useState(false);
+
   return (
     <footer className="bg-sport-black text-white">
       {/* Newsletter Section */}
@@ -39,7 +47,7 @@ export function Footer() {
               <img 
                 src={sportRadarLogo} 
                 alt="Sport Radar Logo" 
-                className="h-8 w-auto"
+                className="h-13 w-auto"
               />
             </Link>
             <p className="text-gray-400 mb-8 font-body leading-relaxed">
@@ -111,18 +119,28 @@ export function Footer() {
             © 2024 Sport Radar. Tous droits réservés.
           </p>
           <div className="flex space-x-8 mt-4 md:mt-0">
-            <a href="#" className="text-gray-400 hover:text-sport-orange text-sm transition-colors duration-200 font-body">
+            <button onClick={() => setIsLegalOpen(true)} className="text-gray-400 hover:text-sport-orange text-sm transition-colors duration-200 font-body">
               Mentions légales
-            </a>
-            <a href="#" className="text-gray-400 hover:text-sport-orange text-sm transition-colors duration-200 font-body">
+            </button>
+            <button onClick={() => setIsPrivacyOpen(true)} className="text-gray-400 hover:text-sport-orange text-sm transition-colors duration-200 font-body">
               Politique de confidentialité
-            </a>
-            <a href="#" className="text-gray-400 hover:text-sport-orange text-sm transition-colors duration-200 font-body">
+            </button>
+            <button onClick={() => setIsCGUOpen(true)} className="text-gray-400 hover:text-sport-orange text-sm transition-colors duration-200 font-body">
               CGU
-            </a>
+            </button>
           </div>
         </div>
       </div>
+
+      <Modal isOpen={isLegalOpen} onClose={() => setIsLegalOpen(false)}>
+        <LegalContent />
+      </Modal>
+      <Modal isOpen={isPrivacyOpen} onClose={() => setIsPrivacyOpen(false)}>
+        <PrivacyContent />
+      </Modal>
+      <Modal isOpen={isCGUOpen} onClose={() => setIsCGUOpen(false)}>
+        <CGUContent />
+      </Modal>
     </footer>
   );
 }

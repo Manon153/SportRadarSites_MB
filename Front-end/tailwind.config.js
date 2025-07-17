@@ -16,6 +16,7 @@ export default {
         'pulse-soft': 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
         'float': 'float 3s ease-in-out infinite',
         'radar': 'radar 2s linear infinite',
+        'fade-in': 'fadeIn 0.3s ease-out',
       },
       keyframes: {
         float: {
@@ -25,6 +26,10 @@ export default {
         radar: {
           '0%': { transform: 'rotate(0deg)' },
           '100%': { transform: 'rotate(360deg)' },
+        },
+        fadeIn: {
+          '0%': { opacity: 0, transform: 'scale(0.95)' },
+          '100%': { opacity: 1, transform: 'scale(1)' },
         }
       },
       backgroundImage: {
