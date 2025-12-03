@@ -1,18 +1,33 @@
-# Ignorer les environnements virtuels
-env/
-.venv/
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# Ignorer les fichiers de config perso
-config.local.json
-secrets.txt
-
-# Ignorer les fichiers temporaires
+# Logs
 *.log
-*.tmp
+.log.
+logs/
 
-# Ignorer les fichiers de VS Code
+# Build output
+dist/
+build/
+
+# Vite cache
+.vite/
+vite.config.ts.timestamp-*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# IDEs & OS
+.idea/
 .vscode/
+.DS_Store
+Thumbs.db
 
-.pem
-
-gitsuper.sh
+# Env files
+.env
+.env.*          # ignore tous les fichiers .env
+!.env.example    # garde un fichier d'exemple versionné
